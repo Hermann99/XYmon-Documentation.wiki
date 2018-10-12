@@ -13,8 +13,8 @@ The special keyword "IGNORE" causes this filesystem to be ignored completely, i.
 
 "INODE" works identical to "DISK", but uses the count of i-nodes in the filesystem instead of the amount of disk space.
 
-**Defaults DISK**: warnlevel=90%, paniclevel=95%
-**Defaults INODE**: warnlevel=70%, paniclevel=90% 
+* **Defaults DISK**: warnlevel=90%, paniclevel=95%
+* **Defaults INODE**: warnlevel=70%, paniclevel=90% 
 
 ### Examples of how to specify disk thresholds for Linux and Windows and using unused space
 
