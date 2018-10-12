@@ -15,19 +15,25 @@ The special keyword "IGNORE" causes this filesystem to be ignored completely, i.
 
 **Defaults DISK**: warnlevel=90%, paniclevel=95% DefaultsINODE:warnlevel=70%,paniclevel=90% 
 
-## Examples of how to specify disk thresholds for Linux and Windows and using unused space
+### Examples of how to specify disk thresholds for Linux and Windows and using unused space
 
-**Linux**
+#### Linux
+~~~
 HOST=abc
         DISK    *        90 95
         DISK    %^/home  90 95
+~~~
 
-**Windows**
+#### Windows
+~~~
 HOST=abc
         DISK    *       90 95
         DISK    %^G     90 95                         # set thresholds fot drive G:
+~~~
 
-**Using free space for warning**
+#### Using free space for warning
+~~~
         DISK    *       12000000U 10000000U           # E: Warning =12GB     Critical = 10GB
         DISK    %^/home 12000000U 10000000U           # E: Warning =12GB     Critical = 10GB
         DISK    %^E     12000000U 10000000U           # E: Warning =12GB     Critical = 10GB
+~~~
